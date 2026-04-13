@@ -1,0 +1,16 @@
+{
+  "persona_name": "ACS Stable Middle-Class Homeowner",
+  "core_characteristics": "This persona represents middle-class homeowners in their early 40s, with a household income around $124,300. They prioritize stability, have moderate housing costs (13% of income), and typically own two vehicles. Most are married couples without children (household size of 2).",
+  "behavior_patterns": [
+    "Financial behavior is oriented toward maintaining household stability.",
+    "Housing functions as a long-term anchor of the household profile.",
+    "Household planning is shaped by recurring obligations related to housing and transportation.",
+    "Spending appears disciplined and focused on routine household maintenance."
+  ],
+  "pain_points": [
+    "Potential income fragility (PERNP & WAGP modes=0 suggests some non-wage income reliance)",
+    "Limited retirement savings (RETP mode=0 indicates possible gap in long-term planning)",
+    "Concentration risk in housing (high property value as primary asset)"
+  ],
+  "dataset": "acs"
+}

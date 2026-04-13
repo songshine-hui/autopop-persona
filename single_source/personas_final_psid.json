@@ -1,0 +1,16 @@
+{
+  "persona_name": "PSID Stable Middle-Class Household",
+  "core_characteristics": "College-educated, employed, family-oriented with moderate life satisfaction and good health. They have substantial housing costs ($41,790 annually) and maintain $2853 average credit card debt despite $214,600 mean family income.",
+  "behavior_patterns": [
+    "Financial behavior is oriented toward preserving household stability.",
+    "Housing plays a central role in long-term household planning.",
+    "Household choices are shaped by recurring obligations and limited short-term flexibility.",
+    "Spending includes routine and preventive household needs, including health-related expenditures."
+  ],
+  "pain_points": [
+    "Time pressure: Persistent feeling of being rushed despite stable employment situation",
+    "Housing-related illiquidity: Heavy asset allocation to home equity may constrain financial flexibility",
+    "Nontrivial health expenditures: Above-average health expenditures without corresponding debt suggests cost-conscious management"
+  ],
+  "dataset": "psid"
+}

@@ -1,0 +1,16 @@
+{
+  "persona_name": "CES Stability-Oriented Middle-Class Household",
+  "core_characteristics": "Middle-aged, dual-income household with moderate education (high school diploma), owning their home and two vehicles. They are in the top 15% income bracket with stable salary-based earnings and no current reliance on social security.",
+  "behavior_patterns": [
+    "Financial behavior is stability-oriented and centered on maintaining current household security.",
+    "Housing serves as a long-term anchor of the household profile.",
+    "Household choices are shaped by recurring obligations tied to housing, transportation, and family operations.",
+    "Spending appears practical and focused on routine household needs."
+  ],
+  "pain_points": [
+    "Potential income volatility risk with multiple earners - losing one income stream could destabilize household economics",
+    "Limited upward mobility with moderate education levels despite relatively high income",
+    "Asset concentration risk - wealth tied heavily in home and vehicles without visible diversified investments"
+  ],
+  "dataset": "ces"
+}

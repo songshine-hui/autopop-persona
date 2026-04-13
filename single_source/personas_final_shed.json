@@ -1,0 +1,16 @@
+{
+  "persona_name": "SHED Secure Dual-Income Professional",
+  "core_characteristics": "This persona represents a financially stable, dual-income household with a bachelor's degree or higher, earning between $100,000 to $149,999 annually. They are married/partnered without children under 18 at home, employed full-time, and not providing adult caregiving.",
+  "behavior_patterns": [
+    "Financial behavior prioritizes stability and long-term security.",
+    "Household planning reflects recurring obligations and limited short-term liquidity.",
+    "Spending is managed in a disciplined way and oriented toward routine household needs.",
+    "Residential decisions favor continuity and stability."
+  ],
+  "pain_points": [
+    "Lack of liquid emergency savings despite overall financial wellbeing.",
+    "Potential over-reliance on long-term savings vehicles at the expense of short-term liquidity.",
+    "Possible complacency in financial planning given stable but not exceptional income level."
+  ],
+  "dataset": "shed"
+}

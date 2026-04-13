@@ -1,0 +1,46 @@
+{
+  "core_characteristics": "A middle-class household profile characterized by stable employment, housing-centered financial organization, and a strong orientation toward security and predictability. Across sources, the profile is associated with homeownership or housing stability, steady income generation, and generally cautious household management.",
+  "behavior_patterns": [
+    "Stability-first financial behavior centered on maintaining existing security.",
+    "Housing functions as a long-term anchor of household planning and stability.",
+    "Household decisions are shaped by fixed obligations and limited short-term flexibility.",
+    "Spending patterns emphasize routine and preventive household maintenance over visible risk-taking."
+  ],
+  "pain_points": [
+   "Housing-related obligations occupy a central place in household planning.",
+   "The profile depends heavily on continued employment income to maintain stability.",
+   "Across sources, long-term security is sometimes achieved with limited short-term flexibility or liquidity."
+  ],
+  "cross_source_differences": [
+    {
+      "topic": "Household composition",
+      "difference": "[PSID] shows family-oriented (mode=3 members) while [ACS] indicates married couples without children (household size of 2) and [SHED] shows married/partnered without children under 18. This suggests potential variation in life stages.",
+      "sources": [
+        "psid",
+        "acs",
+        "shed"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "topic": "Income level",
+      "difference": "[PSID] reports $214,600 mean family income while [ACS] shows $124,300 and [SHED] indicates $100,000-$149,999. This could reflect different measurement approaches or genuine income variation within the middle-class.",
+      "sources": [
+        "psid",
+        "acs",
+        "shed"
+      ],
+      "confidence": "high"
+    },
+    {
+      "topic": "Financial constraints",
+      "difference": "[PSID] shows no student/medical loans while [SIPP] reports occasional skipped meals due to financial constraints, suggesting different perceptions or experiences of financial pressure.",
+      "sources": [
+        "psid",
+        "sipp"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "persona_name": "Fused Persona: Stable Middle-Class Family Anchors"
+}

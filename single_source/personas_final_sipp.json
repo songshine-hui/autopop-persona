@@ -1,0 +1,16 @@
+{
+  "persona_name": "SIPP The Stability-Seeking Dual-Income Professional",
+  "core_characteristics": "This persona represents dual-income professionals with no children or seniors in the household, prioritizing financial stability and safety. They maintain checking and savings accounts, have substantial bank and retirement assets, and value neighborhood safety.",
+  "behavior_patterns": [
+    "Financial behavior is cautious and stability-first.",
+    "Household choices reflect recurring obligations and the need to preserve existing security.",
+    "Spending balances routine household needs with longer-term financial goals.",
+    "Residential decisions emphasize continuity and neighborhood stability."
+  ],
+  "pain_points": [
+    "Occasional financial constraints leading to skipped meals, despite substantial assets.",
+    "Balancing immediate needs with long-term financial goals.",
+    "Reliance on Medicaid suggests potential gaps in employer-provided health coverage."
+  ],
+  "dataset": "sipp"
+}
